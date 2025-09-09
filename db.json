@@ -1,391 +1,1011 @@
 {
-
-    "MovieName": [
-      { "id": 1, "title": "Iron Man" },
-      { "id": 2, "title": "The Incredible Hulk" },
-      { "id": 3, "title": "Thor" },
-      { "id": 4, "title": "Captain America"},
-      {"id": 5, "title": "The Avengers"},
-      { "id": 6, "title": "Guardians of the Galaxy" },
-      { "id": 7, "title": "Ant-Man" },
-      { "id": 8, "title": "Doctor Strange" },
-      { "id": 9, "title": "Spider-Man"},
-      {"id": 10, "title": "Black Panther "},
-      { "id": 11, "title": "Captain Marvel" }
-     
-    ],
-
-
-
-
-    "Mostwatched": [
-       {
-    "id": 7,
-    "catId": 1,
-    "title": "Ironman-3",
-    "movielink": "https://www.justwatch.com/in/movie/iron-man-3",
-    "image": "Ironman-3.jpg",
-    "video": "111.mp4",
-    "description": "After the Battle of New York, Tony Stark struggles with anxiety..."
-  },
-  {
-    "id": 8,
-    "catId": 3,
-    "title": "Thor-2",
-    "movielink": "https://www.justwatch.com/in/movie/thor-the-dark-world",
-    "image": "Thor-2.jpg",
-    "video": "111.mp4",
-    "description": "Thor battles to restore peace across the Nine Realms..."
-  },
-  {
-    "id": 9,
-    "catId": 4,
-    "title": "Captain America-2",
-    "movielink": "https://www.justwatch.com/in/movie/captain-america-the-winter-soldier",
-    "image": "CaptainAmerica-2.jpg",
-    "video": "111.mp4",
-    "description": "Steve Rogers, now working for S.H.I.E.L.D., struggles to adjust..."
-  },
-  {
-    "id": 10,
-    "catId": 6,
-    "title": "Guardians of the galaxy 1",
-    "movielink": "https://www.justwatch.com/in/movie/guardians-of-the-galaxy",
-    "image": "Guardiansofthegalaxy-1.jpg",
-    "video": "111.mp4",
-    "description": "Space adventurer Peter Quill, also known as Star-Lord, steals a mysterious orb..."
-  },
-  {
-    "id": 15,
-    "catId": 6,
-    "title": "GotG-2",
-    "movielink": "https://www.justwatch.com/in/movie/guardians-of-the-galaxy-vol-2",
-    "video": "111.mp4",
-    "image": "GotG-2.jpg",
-    "description": "The Guardians—Star-Lord, Gamora, Drax, Rocket, and Baby Groot—are hired for a mission..."
-  },
-  {
-    "id": 11,
-    "catId": 5,
-    "title": "Avengers 2",
-    "movielink": "https://www.justwatch.com/in/movie/avengers-age-of-ultron",
-    "image": "Avenger-2.jpg",
-    "video": "111.mp4",
-    "description": "The Avengers retrieve Loki’s scepter but accidentally create a powerful AI..."
-  },
-  {
-    "id": 12,
-    "catId": 7,
-    "title": "Antman-1",
-    "movielink": "https://www.justwatch.com/in/movie/ant-man",
-    "image": "Antman-1.jpg",
-    "video": "111.mp4",
-    "description": "Scott Lang, a skilled thief trying to turn his life around..."
-  },
-  {
-    "id": 13,
-    "catId": 4,
-    "title": "Captainamerica-3",
-    "movielink": "https://www.justwatch.com/in/movie/captain-america-civil-war",
-    "video": "111.mp4",
-    "image": "Captainamerica-3.jpg",
-    "description": "After a mission goes wrong, the government proposes the Sokovia Accords..."
-  }
-
-    ],
-   "Allmovie": [
-  {
-    "id": 5,
-    "catId": 4,
-    "title": "Captain America: The First Avenger",
-    "movielink": "https://www.justwatch.com/in/movie/captain-america-the-first-avenger",
-    "image": "CaptainAmerica-1.jpg",
-    "video": "Captain America1.mp4",
-    "description": "During World War II, Steve Rogers, a frail but determined man, is chosen for a secret experiment..."
-  },
-  {
-    "id": 21,
-    "catId": 11,
-    "title": "captainmarvel-1",
-    "movielink": "https://www.justwatch.com/in/movie/captain-marvel",
-    "video": "111.mp4",
-    "image": "captainmarvel-1.jpg",
-    "description": "Vers, a warrior of the Kree race, suffers from mysterious visions of a past she can’t remember..."
-  },
-  {
-    "id": 1,
-    "catId": 1,
-    "title": "Iron Man(2008)",
-    "image": "Ironman-1.jpg",
-    "movielink": "https://www.justwatch.com/in/movie/iron-man",
-    "video": "111.mp4",
-    "description": "Billionaire genius Tony Stark is captured by terrorists and forced to build a weapon..."
-  },
-  {
-    "id": 2,
-    "catId": 2,
-    "title": "The Incredible Hulk (2008)",
-    "movielink": "https://www.justwatch.com/in/movie/the-incredible-hulk",
-    "image": "hulk-1.jpg",
-    "video": "The Incredible Hulk 1.mp4",
-    "description": "Scientist Bruce Banner goes into hiding after a failed experiment..."
-  },
-  {
-    "id": 3,
-    "catId": 1,
-    "title": "Iron Man 2(2010)",
-    "movielink": "https://www.justwatch.com/in/movie/iron-man-2",
-    "image": "Ironman-2.jpg",
-    "video": "Iron Man 2.mp4",
-    "description": "With the world aware of his identity as Iron Man, Tony Stark faces pressure..."
-  },
-  {
-    "id": 4,
-    "catId": 3,
-    "title": "Thor(2011)",
-    "movielink": "https://www.justwatch.com/in/movie/thor",
-    "image": "Thor-1.jpg",
-    "video": "Thor 1.mp4",
-    "description": "Thor, the arrogant prince of Asgard, is banished to Earth..."
-  },
-  {
-    "id": 6,
-    "catId": 5,
-    "title": "Marvel’s The First Avengers (2012)",
-    "movielink": "https://www.justwatch.com/in/movie/the-avengers",
-    "image": "The_Avengers-1.jpg",
-    "video": "Marvel_s The Avengers 1.mp4",
-    "description": "When Loki, the Norse god of mischief, steals the Tesseract..."
-  },
-  {
-    "id": 7,
-    "catId": 1,
-    "title": "Ironman-3",
-    "movielink": "https://www.justwatch.com/in/movie/iron-man-3",
-    "image": "Ironman-3.jpg",
-    "video": "111.mp4",
-    "description": "After the Battle of New York, Tony Stark struggles with anxiety..."
-  },
-  {
-    "id": 8,
-    "catId": 3,
-    "title": "Thor-2",
-    "movielink": "https://www.justwatch.com/in/movie/thor-the-dark-world",
-    "image": "Thor-2.jpg",
-    "video": "111.mp4",
-    "description": "Thor battles to restore peace across the Nine Realms..."
-  },
-  {
-    "id": 9,
-    "catId": 4,
-    "title": "Captain America-2",
-    "movielink": "https://www.justwatch.com/in/movie/captain-america-the-winter-soldier",
-    "image": "CaptainAmerica-2.jpg",
-    "video": "111.mp4",
-    "description": "Steve Rogers, now working for S.H.I.E.L.D., struggles to adjust..."
-  },
-  {
-    "id": 10,
-    "catId": 6,
-    "title": "Guardians of the galaxy 1",
-    "movielink": "https://www.justwatch.com/in/movie/guardians-of-the-galaxy",
-    "image": "Guardiansofthegalaxy-1.jpg",
-    "video": "111.mp4",
-    "description": "Space adventurer Peter Quill, also known as Star-Lord, steals a mysterious orb..."
-  },
-  {
-    "id": 15,
-    "catId": 6,
-    "title": "GotG-2",
-    "movielink": "https://www.justwatch.com/in/movie/guardians-of-the-galaxy-vol-2",
-    "video": "111.mp4",
-    "image": "GotG-2.jpg",
-    "description": "The Guardians—Star-Lord, Gamora, Drax, Rocket, and Baby Groot—are hired for a mission..."
-  },
-  {
-    "id": 11,
-    "catId": 5,
-    "title": "Avengers 2",
-    "movielink": "https://www.justwatch.com/in/movie/avengers-age-of-ultron",
-    "image": "Avenger-2.jpg",
-    "video": "111.mp4",
-    "description": "The Avengers retrieve Loki’s scepter but accidentally create a powerful AI..."
-  },
-  {
-    "id": 12,
-    "catId": 7,
-    "title": "Antman-1",
-    "movielink": "https://www.justwatch.com/in/movie/ant-man",
-    "image": "Antman-1.jpg",
-    "video": "111.mp4",
-    "description": "Scott Lang, a skilled thief trying to turn his life around..."
-  },
-  {
-    "id": 13,
-    "catId": 4,
-    "title": "Captainamerica-3",
-    "movielink": "https://www.justwatch.com/in/movie/captain-america-civil-war",
-    "video": "111.mp4",
-    "image": "Captainamerica-3.jpg",
-    "description": "After a mission goes wrong, the government proposes the Sokovia Accords..."
-  },
-  {
-    "id": 18,
-    "catId": 10,
-    "title": "blackpanther 1",
-    "movielink": "https://www.justwatch.com/in/movie/black-panther",
-    "video": "111.mp4",
-    "image": "blackpanther-1.jpg",
-    "description": "After the death of his father, T’Challa returns to Wakanda..."
-  },
-  {
-    "id": 16,
-    "catId": 9,
-    "title": "Spiderman-1",
-    "movielink": "https://www.justwatch.com/in/movie/spider-man-homecoming",
-    "video": "111.mp4",
-    "image": "Spiderman-1.jpg",
-    "description": "After his battle alongside the Avengers in Captain America: Civil War..."
-  },
-  {
-    "id": 14,
-    "catId": 8,
-    "title": "Doctor Strange",
-    "movielink": "https://www.justwatch.com/in/movie/doctor-strange-2016",
-    "image": "DoctorStrange-1.jpg",
-    "video": "111.mp4",
-    "description": "Dr. Stephen Strange, a brilliant but arrogant neurosurgeon..."
-  },
-  {
-    "id": 17,
-    "catId": 3,
-    "title": "Thor-3",
-    "movielink": "https://www.justwatch.com/in/movie/thor-ragnarok",
-    "video": "111.mp4",
-    "image": "Thor-3.jpg",
-    "description": "Thor discovers that his long-lost sister, Hela, the Goddess of Death..."
-  },
-  {
-    "id": 20,
-    "catId": 7,
-    "title": "Antman 2",
-    "movielink": "https://www.justwatch.com/in/movie/ant-man-and-the-wasp",
-    "image": "Antman-2.jpg",
-    "video": "111.mp4",
-    "description": "Scott Lang, under house arrest after the events of Captain America: Civil War..."
-  },
-  {
-    "id": 19,
-    "catId": 5,
-    "title": "Avengers 3",
-    "movielink": "https://www.justwatch.com/in/movie/avengers-infinity-war",
-    "video": "111.mp4",
-    "image": "Avenger-3.jpg",
-    "description": "After Thanos wipes out half of all life with the Infinity Gauntlet..."
-  },
-  {
-    "id": 22,
-    "catId": 5,
-    "title": "Avenger-4",
-    "video": "111.mp4",
-    "movielink": "https://www.justwatch.com/in/movie/avengers-endgame",
-    "image": "Avenger-4.jpg",
-    "description": "After the events of Avengers: Endgame, Peter Parker struggles with Tony Stark’s death..."
-  },
-  {
-    "id": 23,
-    "catId": 9,
-    "title": "spider-2",
-    "movielink": "https://www.justwatch.com/in/movie/spider-man-far-from-home",
-    "video": "111.mp4",
-    "image": "spider-2.jpg",
-    "description": "After the events of Avengers: Endgame, Peter Parker struggles with Tony Stark’s death..."
-  }
-],
-      "Favourite": [
-
-        {
-          "id": 21,
-      "catId":11,
-      "title": "captainmarvel-1",
-      "movielink": "https://www.justwatch.com/in/movie/captain-marvel",
-      "video": "111.mp4",
-      "image": "captainmarvel-1.jpg",
-          "description": "Vers, a warrior of the Kree race, suffers from mysterious visions of a past she can’t remember. After crash-landing on Earth in the 1990s, she teams up with a young Nick Fury and discovers she was once Carol Danvers, a former Air Force pilot. She learns that the Kree have been manipulating her and that the Skrulls, their supposed enemies, are actually refugees seeking safety. Embracing her true identity, she unlocks her full powers and defeats the Kree forces. Carol then leaves Earth to help the Skrulls find a new home, while Fury begins laying the foundation for the Avengers Initiative."
-          
-          },
-
-          {
-             "id": 16,
-        "catId": 9,
-       "title": "Spiderman-1",
-       "movielink": "https://www.justwatch.com/in/movie/spider-man-homecoming",
-       "video": "111.mp4",
-      "image": "Spiderman-1.jpg",
-          "description": "After his battle alongside the Avengers in Captain America: Civil War, Peter Parker struggles to balance high school life with his superhero duties. Eager to prove himself to Tony Stark, he investigates illegal alien weapon sales linked to Adrian Toomes, aka the Vulture. When Peter discovers that Toomes is his crush Liz’s father, the stakes become personal. Defying Tony’s orders, he faces Vulture in a final battle and stops him from stealing advanced tech. Choosing responsibility over glory, Peter declines an offer to join the Avengers, proving he is more than just a 'friendly neighborhood Spider-Man."
-            
-        },
-        {
-          "id": 10,
-      "catId": 6,
-     "title": "Guardians of the galaxy 1",
-     "movielink": "https://www.justwatch.com/in/movie/guardians-of-the-galaxy",
-    "image": "Guardiansofthegalaxy-1.jpg",
-    "video": "111.mp4",
-         "description": "Space adventurer Peter Quill, also known as Star-Lord, steals a mysterious orb, making him the target of the ruthless warlord Ronan the Accuser. While on the run, he forms an unlikely team with assassin Gamora, warrior Drax the Destroyer, tech-savvy raccoon Rocket, and the gentle but powerful tree-like creature Groot. When they discover the orb contains the Infinity Stone, capable of immense destruction, they unite to stop Ronan from using it to destroy planets. In an epic battle, they defeat Ronan with the power of friendship and music, becoming the Guardians of the Galaxy.."
-          
-        },
-         {
-      "id": 11,
-      "catId": 5,
-      "title": "Avengers 2",
-      "movielink": "https://www.justwatch.com/in/movie/avengers-age-of-ultron",
-      "image": "Avenger-2.jpg",
-      "video": "111.mp4",
-      "description": "The Avengers retrieve Loki’s scepter but accidentally create a powerful AI, Ultron, when Tony Stark and Bruce Banner attempt to build a global defense system. Ultron turns against humanity, planning to wipe it out using an artificial meteor. Along the way, the Avengers encounter the super-powered twins, Wanda and Pietro Maximoff, as well as the synthetic android Vision, created from the Mind Stone. In a climactic battle, the Avengers defeat Ultron, but Pietro sacrifices himself, and the city of Sokovia is destroyed. The film ends with new heroes—Vision, Scarlet Witch, Falcon, and War Machine—joining the Avengers, setting the stage for future conflicts."
-    },{
-        "id": 12,
-        "catId": 7,
-        "title": "Antman-1",
-        "movielink": "https://www.justwatch.com/in/movie/ant-man",
-        "image": "Antman-1.jpg",
-        "video": "111.mp4",
-        "description": "Scott Lang, a skilled thief trying to turn his life around, is recruited by scientist Hank Pym to wear a powerful suit that allows him to shrink in size while increasing his strength. Trained by Hank and his daughter Hope van Dyne, Scott must stop Darren Cross, Hank’s former protégé, from mass-producing dangerous shrinking technology. With the help of his friends and his newfound abilities, Scott defeats Cross, who becomes the villainous Yellowjacket. In the end, he proves himself as a hero and hints at a new adventure involving the mysterious Quantum Realm."
+  "restaurants": [
+    {
+      "id": 1,
+      "resName": "Punjabi Rasoi",
+      "cuisine": "North Indian, Punjabi, Asian",
+      "rating": "4.5",
+      "eta": "27 mins",
+      "image": "https://github.com/user-attachments/assets/90e817bc-65ab-48ed-9aab-afdada58cb38",
+      "menu": [
+      {
+        "id": 101,
+        "name": "Butter Chicken",
+        "price": 350,
+        "rating": 4.7,
+        "description": "Creamy tomato-based curry with tender chicken pieces, flavored with Indian spices.",
+        "image": "https://github.com/user-attachments/assets/2300e36f-5cc7-4bef-9d46-6180932ee7e6"
       },
       {
-        "id": 13,
-        "catId": 4,
-       "title": "Captainamerica-3",
-       "movielink": "https://www.justwatch.com/in/movie/captain-america-civil-war",
-       "video": "Spiderman-1.mp4",
-      "image": "Captainamerica-3.jpg",
-      "description": "After a mission goes wrong, the government proposes the Sokovia Accords, which would place the Avengers under official oversight. This divides the team—Iron Man supports regulation, while Captain America opposes it, fearing loss of freedom. When Bucky Barnes (the Winter Soldier) is framed for a terrorist attack, Cap protects him, leading to a clash between the two factions. The conflict escalates when Zemo, the real mastermind, reveals that Bucky was brainwashed into killing Tony Stark’s parents. A brutal fight follows, leaving the Avengers fractured. Cap and his allies go into hiding, while Tony is left questioning everything, setting the stage for Avengers: Infinity War."
-        
+        "id": 102,
+        "name": "Paneer Tikka",
+        "price": 280,
+        "rating": 4.5,
+        "description": "Char-grilled paneer cubes marinated with yogurt and spices.",
+        "image": "https://github.com/user-attachments/assets/4cfc1bc9-f6b0-4ae4-b087-05e5c59abfd0"
       },
       {
-          "id": 14,
-          "catId": 8,
-         "title": "Doctor Strange",
-         "movielink": "https://www.justwatch.com/in/movie/doctor-strange-2016",
-        "image": "DoctorStrange-1.jpg",
-        "video": "111.mp4",
-          "description": "Dr. Stephen Strange, a brilliant but arrogant neurosurgeon, loses the use of his hands in a car accident. Desperate for a cure, he travels to Kamar-Taj, where he learns the mystical arts from the Ancient One. As he masters sorcery, he discovers a dark plot by Kaecilius, a rogue sorcerer seeking to unleash Dormammu, a powerful cosmic entity. Using intelligence and time manipulation, Strange outsmarts Dormammu and forces him to leave Earth. Accepting his new role as the Sorcerer Supreme, he protects reality from mystical threats, setting up his future battles in the Marvel universe."
-         
+        "id": 103,
+        "name": "Dal Makhani",
+        "price": 240,
+        "rating": 4.6,
+        "description": "Slow-cooked black lentils enriched with butter and cream.",
+        "image": "https://github.com/user-attachments/assets/3dc2d2b2-45d6-44e3-acec-de35b3e44d92"
+      },
+      {
+        "id": 104,
+        "name": "Tandoori Chicken",
+        "price": 320,
+        "rating": 4.8,
+        "description": "Marinated chicken grilled in a tandoor with authentic Punjabi spices.",
+        "image": "https://github.com/user-attachments/assets/2afbceac-d0db-4798-b919-a3f1eba6d6ca"
+      },
+      {
+        "id": 105,
+        "name": "Aaloo Paratha",
+        "price": 180,
+        "rating": 4.5,
+        "description": "Stuffed wheat flatbread with spiced mashed potatoes, served with butter and curd.",
+        "image": "https://github.com/user-attachments/assets/cb3256fb-9346-4cef-8659-51cba902027b"
+      },
+      {
+        "id": 106,
+        "name": "Lassi",
+        "price": 90,
+        "rating": 4.7,
+        "description": "Refreshing Punjabi yogurt-based drink, sweet or salted.",
+        "image": "https://github.com/user-attachments/assets/c9982557-8430-4955-a27c-0bd5eec2e12b"
+      }]
+    },
+    {
+      "id": 2,
+      "resName": "South Spice",
+      "cuisine": "South Indian, Chettinad",
+      "rating": "4.3",
+      "eta": "22 mins",
+      "image": "https://github.com/user-attachments/assets/340efada-c9c8-4f81-84cc-762daa332ffd",
+      "menu": [
+      {
+        "id": 201,
+        "name": "Masala Dosa",
+        "price": 120,
+        "rating": 4.6,
+        "description": "Crispy dosa stuffed with spicy potato filling, served with chutney and sambar.",
+        "image": "https://github.com/user-attachments/assets/b1bb3d7f-7355-451b-b811-72acdbfb5caa"
+      },
+      {
+        "id": 202,
+        "name": "Chettinad Chicken",
+        "price": 320,
+        "rating": 4.7,
+        "description": "Spicy Chettinad-style chicken curry cooked with aromatic spices.",
+        "image": "https://github.com/user-attachments/assets/3dfd558a-d28a-4ffe-82f6-86285c660916"
+      },
+      {
+        "id": 203,
+        "name": "Idli Sambar",
+        "price": 90,
+        "rating": 4.8,
+        "description": "Steamed rice cakes served with flavorful lentil sambar and coconut chutney.",
+        "image": "https://github.com/user-attachments/assets/c0ee05aa-00dd-4665-a55f-a2342fc8b491"
+      },
+      {
+        "id": 204,
+        "name": "Medu Vada",
+        "price": 100,
+        "rating": 4.6,
+        "description": "Crispy lentil doughnuts served with chutney and sambar.",
+        "image": "https://github.com/user-attachments/assets/24c9b2b3-b893-46c2-a54b-93a969f93344"
+      },
+      {
+        "id": 205,
+        "name": "Filter Coffee",
+        "price": 60,
+        "rating": 4.9,
+        "description": "Authentic South Indian strong filter coffee served with milk and sugar.",
+        "image": "https://github.com/user-attachments/assets/69073171-5fe7-4c53-ab7d-633a942373a7"
       }
-
-         
-    
     ]
-
-   
-
-
-
-    
-  }
-  
-
-
-
-
-
+    },
+    {
+      "id": 3,
+      "resName": "Burger Hub",
+      "cuisine": "American, Fast Food",
+      "rating": "4.7",
+      "eta": "18 mins",
+      "image": "https://github.com/user-attachments/assets/12416888-da53-4581-9b8a-f560fa3ab53e",
+      "menu": [
+      {
+        "id": 301,
+        "name": "Cheese Burger",
+        "price": 250,
+        "rating": 4.5,
+        "description": "Juicy chicken patty with melted cheese, lettuce, and tomato in a toasted bun.",
+        "image": "https://github.com/user-attachments/assets/b732eb64-eb6e-444c-ad0c-e904c5bafb71"
+      },
+      {
+        "id": 302,
+        "name": "French Fries",
+        "price": 120,
+        "rating": 4.2,
+        "description": "Crispy golden fries served with ketchup and mayo.",
+        "image": "https://github.com/user-attachments/assets/eaabbf1f-c4d6-43bc-907e-595cc882bee6"
+      },
+      {
+        "id": 303,
+        "name": "Chicken Nuggets",
+        "price": 180,
+        "rating": 4.4,
+        "description": "Crispy and tender bite-sized chicken nuggets served with honey mustard dip.",
+        "image": "https://github.com/user-attachments/assets/6787ef4a-a88b-49ce-ade3-16d59c4d3cc5"
+      },
+      {
+        "id": 304,
+        "name": "Veg Wrap",
+        "price": 200,
+        "rating": 4.3,
+        "description": "Whole wheat wrap filled with fresh veggies, hummus, and dressing.",
+        "image": "https://github.com/user-attachments/assets/d1e7ee43-5d53-4468-aff1-f3c6e5a48655"
+      },
+      {
+        "id": 305,
+        "name": "Chocolate Shake",
+        "price": 150,
+        "rating": 4.7,
+        "description": "Thick and creamy chocolate milkshake topped with whipped cream.",
+        "image": "https://github.com/user-attachments/assets/e33cb8a1-8055-4d68-9cc0-d2a0e52a293f"
+      }
+    ]
+    },
+    {
+      "id": 4,
+      "resName": "Pasta Palace",
+      "cuisine": "Italian, Continental",
+      "rating": "4.4",
+      "eta": "20 mins",
+      "image": "https://github.com/user-attachments/assets/b8c9200c-b95a-4371-9965-9b51d917875e",
+      "menu": [
+      {
+        "id": 401,
+        "name": "Penne Alfredo",
+        "price": 280,
+        "rating": 4.6,
+        "description": "Rich and creamy Alfredo sauce tossed with penne pasta and parmesan cheese.",
+        "image": "https://images.unsplash.com/photo-1581228258201-fe6e5861d1f6?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cGVubmUlMjBhbGZyZWRvfGVufDB8fDB8fHww"
+      },
+      {
+        "id": 402,
+        "name": "Spaghetti Carbonara",
+        "price": 320,
+        "rating": 4.7,
+        "description": "Classic Italian pasta with pancetta, egg, and parmesan cheese.",
+        "image": "https://media.istockphoto.com/id/1142391463/photo/pasta-carbonara.webp?a=1&b=1&s=612x612&w=0&k=20&c=JQzF3EBMOs06KMLskSGV_P0rhzl7oFeoEV8Uq-1w_Vk="
+      },
+      {
+        "id": 403,
+        "name": "Margherita Pizza",
+        "price": 300,
+        "rating": 4.5,
+        "description": "Classic Italian pizza topped with fresh tomatoes, mozzarella, and basil.",
+        "image": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8TWFyZ2hlcml0YSUyMFBpenphfGVufDB8fDB8fHww"
+      },
+      {
+        "id": 404,
+        "name": "Garlic Bread",
+        "price": 150,
+        "rating": 4.8,
+        "description": "Crispy garlic bread topped with butter and herbs, served with marinara sauce.",
+        "image": "https://media.istockphoto.com/id/138012434/photo/garlic-bread-baguette.webp?a=1&b=1&s=612x612&w=0&k=20&c=TNvcp2Ka1GAZtkfQi7v_59NhuUszttIfBzE9D4yOpi0="
+      },
+      {
+        "id": 405,
+        "name": "Tiramisu",
+        "price": 250,
+        "rating": 4.9,
+        "description": "Classic Italian dessert with layers of mascarpone, espresso, and cocoa.",
+        "image": "https://images.unsplash.com/photo-1712262582493-01aa9ec5c7f8?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHRpcmFtaXN1fGVufDB8fDB8fHww"
+      }
+    ]
+    },
+    {
+      "id": 5,
+      "resName": "Sushi House",
+      "cuisine": "Japanese, Sushi, Asian",
+      "rating": "4.8",
+      "eta": "25 mins",
+      "image": "https://github.com/user-attachments/assets/0d6506bb-c457-4691-b35b-a283b1a2e705",
+      "menu": [
+      {
+        "id": 501,
+        "name": "Salmon Sushi",
+        "price": 350,
+        "rating": 4.7,
+        "description": "Fresh salmon slices over seasoned rice, served with soy sauce and wasabi.",
+        "image": "https://plus.unsplash.com/premium_photo-1668146927669-f2edf6e86f6f?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8U2FsbW9uJTIwU3VzaGl8ZW58MHx8MHx8fDA%3D"
+      },
+      {
+        "id": 502,
+        "name": "Tuna Roll",
+        "price": 320,
+        "rating": 4.6,
+        "description": "Fresh tuna wrapped in seaweed and sushi rice, served with ginger and wasabi.",
+        "image": "https://media.istockphoto.com/id/168517870/photo/tuna-salad-wrap-sandwich.webp?a=1&b=1&s=612x612&w=0&k=20&c=n6eAKab5ssDJ8UgBm92FsWMO8Rl8bbWw-R3cg3MEEkY="
+      },
+      {
+        "id": 503,
+        "name": "Tempura Prawns",
+        "price": 280,
+        "rating": 4.7,
+        "description": "Crispy battered prawns served with a sweet soy dipping sauce.",
+        "image": "https://media.istockphoto.com/id/184658471/photo/shrimp-tempura-roll.webp?a=1&b=1&s=612x612&w=0&k=20&c=Hv2Yr3nT2fdEtIThN5_nFsHRHl0M4fBkHhhu2s02fys="
+      },
+      {
+        "id": 504,
+        "name": "Miso Soup",
+        "price": 120,
+        "rating": 4.5,
+        "description": "Traditional Japanese soup made with miso paste, tofu, and seaweed.",
+        "image": "https://media.istockphoto.com/id/1149063024/photo/japanese-miso-soup.webp?a=1&b=1&s=612x612&w=0&k=20&c=0rSuq06E5jU2U2w6uy8y9ZPPCFcaCzJcZE47PR0nhoc="
+      },
+      {
+        "id": 505,
+        "name": "Matcha Ice Cream",
+        "price": 180,
+        "rating": 4.9,
+        "description": "Refreshing green tea-flavored ice cream, a perfect dessert.",
+        "image": "https://media.istockphoto.com/id/1145533965/photo/delicious-matcha-ice-cream-cone.webp?a=1&b=1&s=612x612&w=0&k=20&c=B_P19lB9txEZmd7GyFG3Py-936LFyBD2SZCWJBtFgGk="
+      }
+    ]
+    },
+    {
+      "id": 6,
+      "resName": "Tandoori Tales",
+      "cuisine": "North Indian, Mughlai",
+      "rating": "4.5",
+      "eta": "30 mins",
+      "image": "https://github.com/user-attachments/assets/1179496c-7f8a-4545-8bc6-fb504bf575f1",
+      "menu": [
+      {
+        "id": 601,
+        "name": "Tandoori Chicken",
+        "price": 350,
+        "rating": 4.8,
+        "description": "Marinated chicken grilled in a tandoor with authentic Indian spices.",
+        "image": "https://plus.unsplash.com/premium_photo-1669245207961-0281fd9396eb?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8VGFuZG9vcmklMjBDaGlja2VufGVufDB8fDB8fHww"
+      },
+      {
+        "id": 602,
+        "name": "Chicken Seekh Kebab",
+        "price": 320,
+        "rating": 4.6,
+        "description": "Juicy minced chicken kebabs grilled with aromatic spices, served with chutney.",
+        "image": "https://media.istockphoto.com/id/1398259439/photo/chicken-seekh-kebab.webp?a=1&b=1&s=612x612&w=0&k=20&c=MFPSHTqyv7TicAi7IzKmMYy7MiQvWZ5jpD-kj32Qiuo="
+      },
+      {
+        "id": 603,
+        "name": "Mutton Rogan Josh",
+        "price": 400,
+        "rating": 4.7,
+        "description": "Kashmiri-style slow-cooked mutton curry with flavorful spices.",
+        "image": "https://media.istockphoto.com/id/2226080008/photo/lamb-rogan-josh-is-traditional-indian-lamb-curry.webp?a=1&b=1&s=612x612&w=0&k=20&c=e1DmYjQKErxi8wWeN29VsT0Ej6eH0_Nh5rWpjTnRNh8="
+      },
+      {
+        "id": 604,
+        "name": "Tandoori Roti",
+        "price": 50,
+        "rating": 4.5,
+        "description": "Whole wheat flatbread cooked in a tandoor, best served with curries.",
+        "image": "https://media.istockphoto.com/id/1412774152/photo/tandoori-roti-indian-baked-flatbread.webp?a=1&b=1&s=612x612&w=0&k=20&c=hqcymPESaKQCVOkLT7Me8mXe8_0NyUskDeMoAPcrCDY="
+      },
+      {
+        "id": 605,
+        "name": "Shahi Tukda",
+        "price": 180,
+        "rating": 4.8,
+        "description": "Rich Mughlai dessert made with fried bread soaked in saffron-infused milk and garnished with nuts.",
+        "image": "https://media.istockphoto.com/id/2148854220/photo/shahi-tukda-or-shahi-tukra-bread-pudding-sweet-made-with-bread.webp?a=1&b=1&s=612x612&w=0&k=20&c=JlzRjkFd9jT9IARnbHDNL4EK97T62UeQDcpaOV4BcFI="
+      }
+    ]
+    },
+    {
+      "id": 7,
+      "resName": "The Mexican Bowl",
+      "cuisine": "Mexican, Tex-Mex",
+      "rating": "4.2",
+      "eta": "24 mins",
+      "image": "https://github.com/user-attachments/assets/d4150501-f48c-41de-8248-4ed8a42d9b51",
+      "menu": [
+      {
+        "id": 701,
+        "name": "Tacos Al Pastor",
+        "price": 250,
+        "rating": 4.5,
+        "description": "Traditional Mexican tacos filled with marinated pork, pineapple, and fresh cilantro.",
+        "image": "https://media.istockphoto.com/id/2206089001/photo/traditional-mexican-tacos-al-pastor-with-fresh-lime-and-salsa-on-a-rustic-table.webp?a=1&b=1&s=612x612&w=0&k=20&c=YfrkMf6iinWTO3NaEhhQxO0N2KjDfbKitzV3-16rodY="
+      },
+      {
+        "id": 702,
+        "name": "Nachos Supreme",
+        "price": 280,
+        "rating": 4.4,
+        "description": "Crispy nachos loaded with cheese, salsa, guacamole, sour cream, and jalapenos.",
+        "image": "https://media.istockphoto.com/id/1083438596/photo/nachos-supreme-mexican-food-nachos.webp?a=1&b=1&s=612x612&w=0&k=20&c=25kukrzH6BrUVhnwvdEhqXvXqWaz-CVzFPZCjZ4oEzA="
+      },
+      {
+        "id": 703,
+        "name": "Chicken Quesadilla",
+        "price": 320,
+        "rating": 4.6,
+        "description": "Grilled tortilla filled with melted cheese, spicy chicken, and bell peppers.",
+        "image": "https://media.istockphoto.com/id/912716508/photo/quesadilla-with-sauces.webp?a=1&b=1&s=612x612&w=0&k=20&c=p808EWtfIoAd5M_2m4hlHp-kCecvjy3vgFsO00O2IIE="
+      },
+      {
+        "id": 704,
+        "name": "Burrito Bowl",
+        "price": 350,
+        "rating": 4.7,
+        "description": "A bowl of rice, beans, grilled chicken, salsa, cheese, and sour cream.",
+        "image": "https://media.istockphoto.com/id/2166935310/photo/black-beans-rice-bowl-for-vegan-diet.webp?a=1&b=1&s=612x612&w=0&k=20&c=APjnSCfrdhRa0DGMBro0102Sr0kYxfVLo0lvwMJ2RmY="
+      },
+      {
+        "id": 705,
+        "name": "Churros",
+        "price": 180,
+        "rating": 4.8,
+        "description": "Crispy fried dough coated in cinnamon sugar, served with chocolate dip.",
+        "image": "https://plus.unsplash.com/premium_photo-1713687789756-b38c7870eef6?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Q2h1cnJvc3xlbnwwfHwwfHx8MA%3D%3D"
+      }
+    ]
+    },
+    {
+      "id": 8,
+      "resName": "Delhi Chaat Bazaar",
+      "cuisine": "Street Food, North Indian",
+      "rating": "4.0",
+      "eta": "15 mins",
+      "image": "https://github.com/user-attachments/assets/ca1d1efd-e88b-4856-9963-239f21d6879e",
+      "menu": [
+      {
+        "id": 801,
+        "name": "Gol Gappa (Pani Puri)",
+        "price": 80,
+        "rating": 4.6,
+        "description": "Crispy hollow puris filled with spicy tangy water and mashed potatoes.",
+        "image": "https://media.istockphoto.com/id/1314329942/photo/goal-gappa-or-pani-puri.webp?a=1&b=1&s=612x612&w=0&k=20&c=gipl8gjcid4yNp9cIjVEvhyAFdlFyplwGXYgRv0jdoI="
+      },
+      {
+        "id": 802,
+        "name": "Aloo Tikki Chaat",
+        "price": 120,
+        "rating": 4.5,
+        "description": "Crispy aloo tikkis topped with chutneys, curd, and sev.",
+        "image": "https://media.istockphoto.com/id/1204866803/photo/indian-potato-patties-aloo-tikki-served-with-yogurt-close-up-in-a-dish-horizontal-top-view.webp?a=1&b=1&s=612x612&w=0&k=20&c=3-J1DrLEjB0jlLiLT3LNoiLdZ5phcdQ7OIs1DnSsaVo="
+      },
+      {
+        "id": 803,
+        "name": "Dahi Puri",
+        "price": 100,
+        "rating": 4.4,
+        "description": "Crispy puris stuffed with curd, tamarind chutney, and fresh coriander.",
+        "image": "https://media.istockphoto.com/id/1314802039/photo/forehead-castle-chat.webp?a=1&b=1&s=612x612&w=0&k=20&c=qGWTSVYi3yF8qg338r5VDUIHxHdCfsW9xdWAos-_xqM="
+      },
+      {
+        "id": 804,
+        "name": "Samosa Chaat",
+        "price": 150,
+        "rating": 4.5,
+        "description": "Crushed samosas topped with spicy chole, onions, and chutneys.",
+        "image": "https://media.istockphoto.com/id/506180816/photo/samosa-chaat.webp?a=1&b=1&s=612x612&w=0&k=20&c=L7piFxz6cV7zoXHlmtPaUIdz76TEef3lQXC-eDzyJ1A="
+      },
+      {
+        "id": 805,
+        "name": "Raj Kachori",
+        "price": 180,
+        "rating": 4.7,
+        "description": "A large stuffed kachori filled with potatoes, sprouts, chutneys, and curd.",
+        "image": "https://media.istockphoto.com/id/2227639497/photo/image-of-eating-raj-kachori-at-indian-restaurant-appetiser-starter-potato-basket-chaat-topped.webp?a=1&b=1&s=612x612&w=0&k=20&c=4JoWBSg0SSdB9WMElvh8FG6T8CqToPFS8GRAILYSRYk="
+      }
+    ]
+    },
+    {
+      "id": 9,
+      "resName": "Momos Junction",
+      "cuisine": "Chinese, Tibetan",
+      "rating": "4.1",
+      "eta": "19 mins",
+      "image": "https://github.com/user-attachments/assets/f66d3f6a-c3d3-4015-9a65-72436ed486ab",
+      "menu": [
+      {
+        "id": 901,
+        "name": "Steamed Chicken Momos",
+        "price": 200,
+        "rating": 4.6,
+        "description": "Soft and juicy dumplings stuffed with spiced chicken mince, served with chili sauce.",
+        "image": "https://media.istockphoto.com/id/1379036407/photo/chicken-momos.webp?a=1&b=1&s=612x612&w=0&k=20&c=Bft64Wi-x5wAlsBvdsNrRSlL7koHPoxzA1giAKu45l4="
+      },
+      {
+        "id": 902,
+        "name": "Fried Veg Momos",
+        "price": 220,
+        "rating": 4.5,
+        "description": "Crispy deep-fried vegetable momos served with tangy tomato sauce.",
+        "image": "https://media.istockphoto.com/id/2209919163/photo/delicious-veg-momos-and-noodles-served-in-rustic-style.webp?a=1&b=1&s=612x612&w=0&k=20&c=swwY_qIQEU1-8UYbZ-CffC9hTBQIKYXMss53HQdIS1E="
+      },
+      {
+        "id": 903,
+        "name": "Tandoori Momos",
+        "price": 250,
+        "rating": 4.7,
+        "description": "Momos grilled in tandoor with a smoky flavor, served with spicy mayo.",
+        "image": "https://media.istockphoto.com/id/2148435560/photo/full-frame-image-of-tikka-momos-served-with-tandoori-and-tikka-curry-gravy-street-food.webp?a=1&b=1&s=612x612&w=0&k=20&c=rtkfLBJFf8aPL3eLqTgWym7B0B-c4IU7osCxc5mBtEY="
+      },
+      {
+        "id": 904,
+        "name": "Chilli Garlic Momos",
+        "price": 230,
+        "rating": 4.4,
+        "description": "Stir-fried momos tossed in a spicy garlic sauce.",
+        "image": "https://media.istockphoto.com/id/1218821115/photo/pan-fried-chicken-momo-served-in-a-black-plate-over-moody-background-selective-focus.webp?a=1&b=1&s=612x612&w=0&k=20&c=DaoYy8AyfNGn88tAx7OFZeLlYBfQ83KhNE6zbu-IhIs="
+      },
+      {
+        "id": 905,
+        "name": "Chocolate Momos",
+        "price": 180,
+        "rating": 4.6,
+        "description": "Sweet momos stuffed with molten chocolate, served with ice cream.",
+        "image": "https://media.istockphoto.com/id/2169872077/photo/taiwanese-ciba-cake.webp?a=1&b=1&s=612x612&w=0&k=20&c=1zg5d9_1mLSrGS1lVj8AwTpckBv0q-ZsDUcYwIdkuBI="
+      }
+    ]
+    },
+    {
+      "id": 10,
+      "resName": "Pizza Paradise",
+      "cuisine": "Italian, Fast Food",
+      "rating": "4.6",
+      "eta": "28 mins",
+      "image": "https://github.com/user-attachments/assets/733551b4-ab22-4606-a7ca-7b1144141576",
+      "menu": [
+      {
+        "id": 1001,
+        "name": "Margherita Pizza",
+        "price": 350,
+        "rating": 4.7,
+        "description": "Classic Italian pizza with fresh mozzarella, basil, and tomato sauce.",
+        "image": "https://media.istockphoto.com/id/2219129620/photo/authentic-italian-pizza-with-mozzarella-cheese-close-up-pizza-slice.webp?a=1&b=1&s=612x612&w=0&k=20&c=wUJRX3YZ1IlAx9mNO1uF2FoQVqG9NgeBT1dt7H8tWe4="
+      },
+      {
+        "id": 1002,
+        "name": "Pepperoni Pizza",
+        "price": 400,
+        "rating": 4.8,
+        "description": "Thin crust pizza topped with spicy pepperoni and extra cheese.",
+        "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8UGVwcGVyb25pJTIwUGl6emF8ZW58MHx8MHx8fDA%3D"
+      },
+      {
+        "id": 1003,
+        "name": "BBQ Chicken Pizza",
+        "price": 420,
+        "rating": 4.6,
+        "description": "Grilled chicken, barbecue sauce, and mozzarella on a crispy crust.",
+        "image": "https://media.istockphoto.com/id/489593343/photo/bbq-chicken-pizza.webp?a=1&b=1&s=612x612&w=0&k=20&c=7tu_AJDwy6m1wlk9LMz4Ybrau34MLJeaKlQrbfT9opM="
+      },
+      {
+        "id": 1004,
+        "name": "Veggie Supreme",
+        "price": 380,
+        "rating": 4.5,
+        "description": "Loaded with bell peppers, onions, olives, mushrooms, and mozzarella.",
+        "image": "https://media.istockphoto.com/id/2194753383/photo/supreme-pizza-with-variety-of-topping-including-pepperoni-sausage-mushrooms-onions-and-olives.webp?a=1&b=1&s=612x612&w=0&k=20&c=Sboz-c078ZD3nyefNyiX7tZr4MvvvMqM12sxudzdOTo="
+      },
+      {
+        "id": 1005,
+        "name": "Garlic Breadsticks",
+        "price": 150,
+        "rating": 4.7,
+        "description": "Crispy breadsticks with garlic butter and herbs, served with marinara sauce.",
+        "image": "https://media.istockphoto.com/id/1196410984/photo/garlic-breadsticks.webp?a=1&b=1&s=612x612&w=0&k=20&c=78i09rPmMIqWJBYWQjiMKJr03dDCzzKJ4-a0TIymDYg="
+      }
+    ]
+    },
+    {
+      "id": 11,
+      "resName": "Grill House",
+      "cuisine": "Barbecue, Grill",
+      "rating": "4.4",
+      "eta": "26 mins",
+      "image": "https://github.com/user-attachments/assets/3e541145-458f-4c5c-9c49-fbeb393f2b14",
+      "menu": [
+      {
+        "id": 1101,
+        "name": "BBQ Ribs",
+        "price": 450,
+        "rating": 4.8,
+        "description": "Tender slow-cooked ribs coated in smoky barbecue sauce.",
+        "image": "https://media.istockphoto.com/id/2153175526/photo/grilled-and-smoked-ribs-with-barbeque-sauce.webp?a=1&b=1&s=612x612&w=0&k=20&c=MIAprueO19ILbK_tIPDU-wnIWqnUjQ2TD3xKCQTsvuM="
+      },
+      {
+        "id": 1102,
+        "name": "Grilled Chicken Steak",
+        "price": 380,
+        "rating": 4.6,
+        "description": "Juicy grilled chicken breast served with mashed potatoes and veggies.",
+        "image": "https://media.istockphoto.com/id/2213295426/photo/grilled-chicken-legs-and-chicken-thighs-on-the-flaming-grill.webp?a=1&b=1&s=612x612&w=0&k=20&c=qdK5BG8elvrY8cqCnqoLEz8AvO8eiowHRZfiKdlVTjM="
+      },
+      {
+        "id": 1103,
+        "name": "Spicy Lamb Chops",
+        "price": 420,
+        "rating": 4.7,
+        "description": "Marinated lamb chops grilled to perfection, served with a side salad.",
+        "image": "https://media.istockphoto.com/id/2231823135/photo/lamb-chops.webp?a=1&b=1&s=612x612&w=0&k=20&c=_yxbvyhFjFeRGutmkXwFQBGepN32yxFE7M_--SonznE="
+      },
+      {
+        "id": 1104,
+        "name": "Grilled Salmon",
+        "price": 460,
+        "rating": 4.9,
+        "description": "Fresh salmon fillet grilled with lemon butter sauce.",
+        "image": "https://media.istockphoto.com/id/1214416414/photo/barbecued-salmon-fried-potatoes-and-vegetables-on-wooden-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=AgidLz6RYOwAgDjKVOfDQhR6ePaRIRR6fcIM5Fp9P0A="
+      },
+      {
+        "id": 1105,
+        "name": "Corn on the Cob",
+        "price": 120,
+        "rating": 4.5,
+        "description": "Chargrilled corn seasoned with butter, salt, and pepper.",
+        "image": "https://images.unsplash.com/photo-1548365329-6adbd5e89128?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Q29ybiUyMG9uJTIwdGhlJTIwQ29ifGVufDB8fDB8fHww"
+      }
+    ]
+    },
+    {
+      "id": 12,
+      "resName": "Biryani Point",
+      "cuisine": "North Indian, Biryani",
+      "rating": "4.7",
+      "eta": "23 mins",
+      "image": "https://github.com/user-attachments/assets/7c05295d-7bcd-4aea-827b-c3e61ca51eb5",
+      "menu": [
+      {
+        "id": 1201,
+        "name": "Hyderabadi Chicken Biryani",
+        "price": 350,
+        "rating": 4.9,
+        "description": "Traditional dum-cooked biryani with fragrant basmati rice and tender chicken.",
+        "image": "https://media.istockphoto.com/id/1453499717/photo/chicken-biryani-or-biriyani-served-in-plate-isolated-on-table-top-view-indian-spicy-food.webp?a=1&b=1&s=612x612&w=0&k=20&c=9ne-015JVWzfwWIqV8Xhjg4FVVcqfKScBAa-29nt8ec="
+      },
+      {
+        "id": 1202,
+        "name": "Mutton Biryani",
+        "price": 400,
+        "rating": 4.8,
+        "description": "Slow-cooked mutton biryani with saffron-infused basmati rice.",
+        "image": "https://images.unsplash.com/photo-1697276063790-a68a966b12f7?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8TXV0dG9uJTIwQmlyeWFuaXxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      {
+        "id": 1203,
+        "name": "Veg Biryani",
+        "price": 300,
+        "rating": 4.5,
+        "description": "Aromatic biryani with mixed vegetables, served with raita.",
+        "image": "https://images.unsplash.com/photo-1630409346824-4f0e7b080087?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8VmVnJTIwQmlyeWFuaXxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      {
+        "id": 1204,
+        "name": "Egg Biryani",
+        "price": 320,
+        "rating": 4.6,
+        "description": "Flavorful egg biryani with rich masalas and fluffy basmati rice.",
+        "image": "https://media.istockphoto.com/id/533977506/photo/egg-biryani-or-anda-biryani-using-basmati-rice-and-spices.webp?a=1&b=1&s=612x612&w=0&k=20&c=SS4shMn0i4Qx0cY7Mb2zvsS06jw_tEvk6NsvaSJUjS0="
+      },
+      {
+        "id": 1205,
+        "name": "Mirchi Ka Salan",
+        "price": 180,
+        "rating": 4.7,
+        "description": "A spicy and tangy curry made with green chilies, served with biryani.",
+        "image": "https://media.istockphoto.com/id/1459639785/photo/mirchi-or-mirch-ka-salan-green-chilly-sabzi-it-is-a-popular-indian-chili-and-peanut-curry.webp?a=1&b=1&s=612x612&w=0&k=20&c=7YXAawFaBGAilWk9VBt4oZCIceaUT1T9W95VuQDJuI0="
+      }
+    ]
+    },
+    {
+      "id": 13,
+      "resName": "Thai Express",
+      "cuisine": "Thai, Asian",
+      "rating": "4.5",
+      "eta": "21 mins",
+      "image": "https://github.com/user-attachments/assets/f000a394-42fd-41e6-bf78-898969c05590",
+      "menu": [
+      {
+        "id": 1301,
+        "name": "Pad Thai",
+        "price": 320,
+        "rating": 4.7,
+        "description": "Stir-fried rice noodles with tofu, shrimp, eggs, peanuts, and tamarind sauce.",
+        "image": "https://media.istockphoto.com/id/510163478/photo/pad-thai.webp?a=1&b=1&s=612x612&w=0&k=20&c=dm42ozFnYRldHO7Ph5JSWivfJqusPpu2mbWCq3-4iAo="
+      },
+      {
+        "id": 1302,
+        "name": "Green Curry",
+        "price": 350,
+        "rating": 4.6,
+        "description": "Spicy and creamy green curry with coconut milk, Thai herbs, and chicken.",
+        "image": "https://media.istockphoto.com/id/1140580445/photo/thai-green-curry.webp?a=1&b=1&s=612x612&w=0&k=20&c=U80wT19Oh4tufKpZ-EzYUBC-BLfsEy3eI_rnexP_5oY="
+      },
+      {
+        "id": 1303,
+        "name": "Tom Yum Soup",
+        "price": 280,
+        "rating": 4.5,
+        "description": "Hot and sour Thai soup with shrimp, mushrooms, lemongrass, and lime.",
+        "image": "https://images.unsplash.com/photo-1628430043175-0e8820df47c3?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8VG9tJTIwWXVtJTIwU291cHxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      {
+        "id": 1304,
+        "name": "Thai Basil Chicken",
+        "price": 340,
+        "rating": 4.7,
+        "description": "Spicy stir-fried chicken with Thai basil, garlic, and chili sauce.",
+        "image": "https://media.istockphoto.com/id/1203376683/photo/thai-basil-chicken-asian-style-chicken-in-a-white-bowl-with-chopsticks-white-background-top.webp?a=1&b=1&s=612x612&w=0&k=20&c=QRpVwLr-g1S2NoVQDqgzAD6o1jNUmHAwbM7eOSVm2y0="
+      },
+      {
+        "id": 1305,
+        "name": "Mango Sticky Rice",
+        "price": 240,
+        "rating": 4.8,
+        "description": "Sweet coconut-flavored sticky rice served with fresh mango slices.",
+        "image": "https://media.istockphoto.com/id/2207861140/photo/mango-sticky-rice-in-a-golden-thai-patterned-tray-a-famous-thai-dessert.webp?a=1&b=1&s=612x612&w=0&k=20&c=SAYXoRcn4g1c9jj01eIzU5og8ieQ1o1gckup9GmovpE="
+      }
+    ]
+    },
+    {
+      "id": 14,
+      "resName": "Chinese Wok",
+      "cuisine": "Chinese, Asian",
+      "rating": "4.3",
+      "eta": "20 mins",
+      "image": "https://github.com/user-attachments/assets/0bfede82-734e-4523-b607-d649d1bfcf38",
+      "menu": [
+      {
+        "id": 1401,
+        "name": "Kung Pao Chicken",
+        "price": 330,
+        "rating": 4.6,
+        "description": "Spicy stir-fried chicken with peanuts, bell peppers, and Sichuan sauce.",
+        "image": "https://media.istockphoto.com/id/1067267444/photo/sesame-chicken.webp?a=1&b=1&s=612x612&w=0&k=20&c=qKKKw4M4Sra8_qMRJnnxqwGRwJ7hlcIlBbOJxxsTbdk="
+      },
+      {
+        "id": 1402,
+        "name": "Spring Rolls",
+        "price": 180,
+        "rating": 4.5,
+        "description": "Crispy spring rolls filled with cabbage, carrots, and glass noodles.",
+        "image": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8U3ByaW5nJTIwUm9sbHN8ZW58MHx8MHx8fDA%3D"
+      },
+      {
+        "id": 1403,
+        "name": "Hakka Noodles",
+        "price": 290,
+        "rating": 4.4,
+        "description": "Stir-fried noodles with vegetables, soy sauce, and garlic.",
+        "image": "https://media.istockphoto.com/id/1158271968/photo/hakka-noodles-is-a-popular-indo-chinese-recipes.webp?a=1&b=1&s=612x612&w=0&k=20&c=rZ6-FhcQUwhgfku6L1hK7dBLU367_CDhQpzTqrP7JPI="
+      },
+      {
+        "id": 1404,
+        "name": "Sweet and Sour Pork",
+        "price": 350,
+        "rating": 4.7,
+        "description": "Crispy pork tossed in sweet and tangy sauce with pineapple and bell peppers.",
+        "image": "https://media.istockphoto.com/id/155278138/photo/sweet-and-sour-pork.webp?a=1&b=1&s=612x612&w=0&k=20&c=jyfEF_KpwnRx5MRNEGurcaQsU1WDrbtUxUtscliqTbs="
+      },
+      {
+        "id": 1405,
+        "name": "Dim Sum Platter",
+        "price": 400,
+        "rating": 4.8,
+        "description": "Assorted dumplings including shrimp, chicken, and vegetable dim sums.",
+        "image": "https://plus.unsplash.com/premium_photo-1661431423340-fa30b97312bc?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8RGltJTIwU3VtJTIwUGxhdHRlcnxlbnwwfHwwfHx8MA%3D%3D"
+      }
+    ]
+    },
+    {
+      "id": 15,
+      "resName": "Café Delight",
+      "cuisine": "Cafe, Desserts, Coffee",
+      "rating": "4.2",
+      "eta": "16 mins",
+      "image": "https://github.com/user-attachments/assets/d59f3bac-24c8-43fb-87f1-ae1a27036ff2",
+      "menu": [
+      {
+        "id": 1501,
+        "name": "Cappuccino",
+        "price": 180,
+        "rating": 4.7,
+        "description": "Rich and frothy espresso with steamed milk and foam.",
+        "image": "https://plus.unsplash.com/premium_photo-1674327105280-b86494dfc690?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Q2FwcHVjY2lub3xlbnwwfHwwfHx8MA%3D%3D"
+      },
+      {
+        "id": 1502,
+        "name": "Chocolate Brownie",
+        "price": 220,
+        "rating": 4.6,
+        "description": "Fudgy chocolate brownie topped with walnuts and served with ice cream.",
+        "image": "https://media.istockphoto.com/id/514628322/photo/pile-of-delicious-chocolate-brownies.webp?a=1&b=1&s=612x612&w=0&k=20&c=BmwzNbSIY1v37JOanm5HSAN8c_OilqB7ZtaKMIW0Ksw="
+      },
+      {
+        "id": 1503,
+        "name": "Blueberry Cheesecake",
+        "price": 250,
+        "rating": 4.8,
+        "description": "Creamy cheesecake topped with fresh blueberry compote.",
+        "image": "https://images.unsplash.com/photo-1567327613485-fbc7bf196198?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Qmx1ZWJlcnJ5JTIwQ2hlZXNlY2FrZXxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      {
+        "id": 1504,
+        "name": "Iced Mocha",
+        "price": 200,
+        "rating": 4.5,
+        "description": "Refreshing iced coffee blended with chocolate syrup and cream.",
+        "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8SWNlZCUyME1vY2hhfGVufDB8fDB8fHww"
+      },
+      {
+        "id": 1505,
+        "name": "Pancakes with Maple Syrup",
+        "price": 280,
+        "rating": 4.7,
+        "description": "Fluffy pancakes served with butter and pure maple syrup.",
+        "image": "https://media.istockphoto.com/id/161170090/photo/pancakes-with-berries-and-maple-syrup.webp?a=1&b=1&s=612x612&w=0&k=20&c=vLBnyfpcHHA07gEXKkai5FAKad3vD0ugmNwOLhhFpZc="
+      }
+    ]
+    },
+    {
+      "id": 16,
+      "resName": "Kebab King",
+      "cuisine": "Mughlai, North Indian",
+      "rating": "4.6",
+      "eta": "25 mins",
+      "image": "https://github.com/user-attachments/assets/1b7489f3-b5db-4ba7-8f12-ad1ea8cdec0c",
+      "menu": [
+      {
+        "id": 1601,
+        "name": "Chicken Seekh Kebab",
+        "price": 320,
+        "rating": 4.7,
+        "description": "Juicy minced chicken skewers grilled with Indian spices, served with mint chutney.",
+        "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fENoaWNrZW4lMjBTZWVraCUyMEtlYmFifGVufDB8fDB8fHww"
+      },
+      {
+        "id": 1602,
+        "name": "Mutton Rogan Josh",
+        "price": 400,
+        "rating": 4.8,
+        "description": "Slow-cooked mutton curry with Kashmiri spices, served with naan.",
+        "image": "https://media.istockphoto.com/id/2207609906/photo/image-of-indian-restaurant-dish-dum-style-cooked-lamb-in-gravy-with-masala-rogan-served-in.webp?a=1&b=1&s=612x612&w=0&k=20&c=oBLBaymEsOgRhA8IX5DPHxrFaA9xq5WXao8b7JJJnBQ="
+      },
+      {
+        "id": 1603,
+        "name": "Chicken Tikka",
+        "price": 280,
+        "rating": 4.6,
+        "description": "Boneless chicken marinated in yogurt and spices, grilled to perfection.",
+        "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Q2hpY2tlbiUyMFRpa2thfGVufDB8fDB8fHww"
+      },
+      {
+        "id": 1604,
+        "name": "Shami Kebab",
+        "price": 350,
+        "rating": 4.7,
+        "description": "Minced mutton and lentil patties, spiced and shallow-fried.",
+        "image": "https://media.istockphoto.com/id/1456235385/photo/vegetable-pakora-or-shami-kabab-tikki-with-chutney-sauce-and-dip-served-in-dish-isolated-on.webp?a=1&b=1&s=612x612&w=0&k=20&c=IkxBvsu9dhIArCM-WsW36yyos474syKYlDMun64Wtew="
+      },
+      {
+        "id": 1605,
+        "name": "Tandoori Roti",
+        "price": 50,
+        "rating": 4.5,
+        "description": "Whole wheat flatbread cooked in a tandoor, perfect with Mughlai curries.",
+        "image": "https://media.istockphoto.com/id/1412774152/photo/tandoori-roti-indian-baked-flatbread.webp?a=1&b=1&s=612x612&w=0&k=20&c=hqcymPESaKQCVOkLT7Me8mXe8_0NyUskDeMoAPcrCDY="
+      }
+    ]
+    },
+    {
+      "id": 17,
+      "resName": "Greek Feast",
+      "cuisine": "Greek, Mediterranean",
+      "rating": "4.4",
+      "eta": "29 mins",
+      "image": "https://github.com/user-attachments/assets/b9dd425f-60f2-4ec7-bac6-263a48b95b91",
+      "menu": [
+      {
+        "id": 1701,
+        "name": "Greek Gyro Wrap",
+        "price": 320,
+        "rating": 4.7,
+        "description": "Greek pita wrap filled with grilled lamb, tzatziki sauce, onions, and tomatoes.",
+        "image": "https://media.istockphoto.com/id/959937952/photo/greek-gyros-wraped-in-a-pita-bread-on-a-wooden-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=9jcN_sLqzj90OwaUJfO973txW1MJFkUDtZaDbzyMX20="
+      },
+      {
+        "id": 1702,
+        "name": "Moussaka",
+        "price": 400,
+        "rating": 4.8,
+        "description": "Classic Greek baked dish with layers of eggplant, minced meat, and béchamel sauce.",
+        "image": "https://media.istockphoto.com/id/2196166150/photo/moussaka-greek-beef-and-eggplant-dish-top-view.webp?a=1&b=1&s=612x612&w=0&k=20&c=WBk9vvEuCK3C2NrxNiX5Cbumr9iDlTGXjAe4HFsgso0="
+      },
+      {
+        "id": 1703,
+        "name": "Spanakopita",
+        "price": 280,
+        "rating": 4.6,
+        "description": "Greek pastry stuffed with spinach and feta cheese.",
+        "image": "https://media.istockphoto.com/id/533626647/photo/spanakopita.webp?a=1&b=1&s=612x612&w=0&k=20&c=EZLZD3TESTqJ_uLFqblawDkBgnSW7ub9CPBcPu5Zp_E="
+      },
+      {
+        "id": 1704,
+        "name": "Greek Salad",
+        "price": 250,
+        "rating": 4.7,
+        "description": "Fresh salad with feta cheese, olives, cucumbers, and olive oil dressing.",
+        "image": "https://media.istockphoto.com/id/2222039569/photo/greek-salad-with-feta-cheese.webp?a=1&b=1&s=612x612&w=0&k=20&c=YzmhZeEuRy_O11oG2z5iqJmar0usmRHm33gHI-A1zDg="
+      },
+      {
+        "id": 1705,
+        "name": "Baklava",
+        "price": 180,
+        "rating": 4.9,
+        "description": "Sweet Greek dessert made of layered phyllo pastry filled with nuts and honey.",
+        "image": "https://images.unsplash.com/photo-1676014959543-81df1079b423?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8QmFrbGF2YXxlbnwwfHwwfHx8MA%3D%3D"
+      }
+    ]
+    },
+    {
+      "id": 18,
+      "resName": "Middle Eastern Bites",
+      "cuisine": "Middle Eastern, Lebanese",
+      "rating": "4.5",
+      "eta": "27 mins",
+      "image": "https://github.com/user-attachments/assets/beb21133-41f7-4c55-8187-737d9b672b58",
+      "menu": [
+      {
+        "id": 1801,
+        "name": "Shawarma Wrap",
+        "price": 280,
+        "rating": 4.7,
+        "description": "Thinly sliced marinated chicken wrapped in pita bread with garlic sauce.",
+        "image": "https://media.istockphoto.com/id/180698997/photo/beef-souvlaki-wrap.webp?a=1&b=1&s=612x612&w=0&k=20&c=iPBsE9ekglkK1bMQGS1yt-MuqlQgbxI6eMwv1Swcfd4="
+      },
+      {
+        "id": 1802,
+        "name": "Falafel",
+        "price": 220,
+        "rating": 4.6,
+        "description": "Crispy deep-fried chickpea patties served with hummus and tahini sauce.",
+        "image": "https://images.unsplash.com/photo-1701688596783-231b3764ef67?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8RmFsYWZlbHxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      {
+        "id": 1803,
+        "name": "Hummus with Pita",
+        "price": 250,
+        "rating": 4.8,
+        "description": "Creamy chickpea dip served with warm pita bread.",
+        "image": "https://images.unsplash.com/photo-1683725519288-eab9fa352335?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8SHVtbXVzJTIwd2l0aCUyMFBpdGF8ZW58MHx8MHx8fDA%3D"
+      },
+      {
+        "id": 1804,
+        "name": "Kebab Platter",
+        "price": 450,
+        "rating": 4.9,
+        "description": "A mix of lamb, chicken, and beef kebabs served with grilled veggies and rice.",
+        "image": "https://media.istockphoto.com/id/1370746615/photo/many-types-georgian-shish-kebab-mtsvadi-with-sauce-and-onion-georgian-cuisine-a-large-laid.webp?a=1&b=1&s=612x612&w=0&k=20&c=CQCVBq9VVByrNx6CeXlCm-0ooilhsQR4deAVK9D3NjY="
+      },
+      {
+        "id": 1805,
+        "name": "Baklava",
+        "price": 200,
+        "rating": 4.7,
+        "description": "Sweet layered pastry filled with honey and nuts.",
+        "image": "https://media.istockphoto.com/id/161654499/photo/baklava.webp?a=1&b=1&s=612x612&w=0&k=20&c=1BjZWzPziVXrD_cKnnxL-KN4949sXvkXE9sYo4YeNoM="
+      }
+    ]
+    },
+    {
+      "id": 19,
+      "resName": "Vegan Delights",
+      "cuisine": "Vegan, Healthy Food",
+      "rating": "4.8",
+      "eta": "22 mins",
+      "image": "https://github.com/user-attachments/assets/bfed12e8-fe9d-4168-a71e-70b8c8ac04c5",
+      "menu": [
+      {
+        "id": 1901,
+        "name": "Vegan Buddha Bowl",
+        "price": 320,
+        "rating": 4.9,
+        "description": "A wholesome bowl with quinoa, chickpeas, roasted veggies, avocado, and tahini dressing.",
+        "image": "https://media.istockphoto.com/id/2201068820/photo/female-preparing-aesthetically-pleasing-salad-bowls-adding-dressing-on-top-to-tie-flavors.webp?a=1&b=1&s=612x612&w=0&k=20&c=VHHRo0GoRo1t_SlZzmDfRrS4rSrLfmOHZovQQfVcDpk="
+      },
+      {
+        "id": 1902,
+        "name": "Vegan Burger",
+        "price": 280,
+        "rating": 4.7,
+        "description": "A plant-based burger with a lentil patty, lettuce, tomato, and vegan aioli.",
+        "image": "https://plus.unsplash.com/premium_photo-1712352990095-69809ada6f2a?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8VmVnYW4lMjBCdXJnZXJ8ZW58MHx8MHx8fDA%3D"
+      },
+      {
+        "id": 1903,
+        "name": "Tofu Stir Fry",
+        "price": 350,
+        "rating": 4.8,
+        "description": "Crispy tofu stir-fried with bell peppers, soy sauce, and sesame seeds.",
+        "image": "https://plus.unsplash.com/premium_photo-1712604940796-1a1dd9021bf1?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8VG9mdSUyMFN0aXIlMjBGcnl8ZW58MHx8MHx8fDA%3D"
+      },
+      {
+        "id": 1904,
+        "name": "Avocado Toast",
+        "price": 260,
+        "rating": 4.7,
+        "description": "Whole grain toast topped with smashed avocado, cherry tomatoes, and chili flakes.",
+        "image": "https://media.istockphoto.com/id/1447483076/photo/poached-eggs-on-toast-with-avocado-asparagus-tomatoes-and-sprout-for-healthy-breakfast.webp?a=1&b=1&s=612x612&w=0&k=20&c=gwAQ7sSQPuFRyDvuUiEOKHozGFaj3FRanBM6u7vvP2I="
+      },
+      {
+        "id": 1905,
+        "name": "Vegan Smoothie Bowl",
+        "price": 300,
+        "rating": 4.9,
+        "description": "A blend of berries, banana, and almond milk topped with granola and nuts.",
+        "image": "https://plus.unsplash.com/premium_photo-1712678665743-15e3833da37e?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8VmVnYW4lMjBTbW9vdGhpZSUyMEJvd2x8ZW58MHx8MHx8fDA%3D"
+      }
+    ]
+    },
+    {
+      "id": 20,
+      "resName": "Seafood Haven",
+      "cuisine": "Seafood, Coastal",
+      "rating": "4.6",
+      "eta": "30 mins",
+      "image": "https://github.com/user-attachments/assets/6df0a436-2035-4d02-ba63-580c41ab2140",
+      "menu": [
+      {
+        "id": 2001,
+        "name": "Grilled Salmon",
+        "price": 450,
+        "rating": 4.8,
+        "description": "Fresh salmon fillet grilled with lemon butter sauce and herbs.",
+        "image": "https://plus.unsplash.com/premium_photo-1723478417559-2349252a3dda?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8R3JpbGxlZCUyMFNhbG1vbnxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      {
+        "id": 2002,
+        "name": "Prawn Curry",
+        "price": 400,
+        "rating": 4.7,
+        "description": "Juicy prawns cooked in a coconut-based curry with Indian spices.",
+        "image": "https://media.istockphoto.com/id/479654210/photo/shrimp-in-curry-sauce-in-the-pan-horizontal-top-view.webp?a=1&b=1&s=612x612&w=0&k=20&c=VKWKrKQJOR1CtMxafxeE9lKBcZsGN--MoQnzNZBv4jg="
+      },
+      {
+        "id": 2003,
+        "name": "Lobster Thermidor",
+        "price": 600,
+        "rating": 4.9,
+        "description": "Creamy and cheesy baked lobster dish with a hint of garlic and lemon.",
+        "image": "https://plus.unsplash.com/premium_photo-1719611418448-d77d769e8ede?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TG9ic3RlciUyMFRoZXJtaWRvcnxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      {
+        "id": 2004,
+        "name": "Fish and Chips",
+        "price": 350,
+        "rating": 4.6,
+        "description": "Crispy battered fish served with golden fries and tartar sauce.",
+        "image": "https://images.unsplash.com/photo-1576777647209-e8733d7b851d?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fEZpc2glMjBhbmQlMjBDaGlwc3xlbnwwfHwwfHx8MA%3D%3D"
+      },
+      {
+        "id": 2005,
+        "name": "Crab Masala",
+        "price": 480,
+        "rating": 4.8,
+        "description": "Spicy and flavorful crab cooked with Indian masala and coastal spices.",
+        "image": "https://media.istockphoto.com/id/2218904455/photo/crabs-serving-plate-singapore-chili-crab-singaporean-cuisine-chilli-mud-crab-served-on-a.webp?a=1&b=1&s=612x612&w=0&k=20&c=7BZy9t6d6ZNGJyWyT2RY5v_snjn9aUFjf25I1d-MTNk="
+      }
+    ]
+    }
+  ]
+}
